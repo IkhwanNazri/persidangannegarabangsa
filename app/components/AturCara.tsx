@@ -829,7 +829,7 @@ export default function AturCara() {
 
   {/* VIEW ATUR CARA */}
   <a
-    href="https://heyzine.com/flip-book/4f0737ed53.html"
+    href="https://heyzine.com/flip-book/378178d8cf.html"
     target="_blank"
     rel="noopener noreferrer"
     className={`${BTN_GLOSSY} ${BTN_BIRU}`}

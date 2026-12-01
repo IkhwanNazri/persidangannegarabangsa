@@ -12,7 +12,10 @@ export const gelaran = [
   "Dato'",
   "Puan Sri",
   "Datin",
-  "Dr",
+  "Profesor",
+  "Profesor Emeritus",
+  "⁠Datuk Dr.",
+  "Dr.",
   "Tuan",
   "Puan",
   
